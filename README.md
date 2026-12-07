@@ -54,9 +54,21 @@ A key focus during development was building reusable components, organizing the 
 | Axios | API requests |
 | Vite | Development and build tool |
 
+
 ## Screenshots
 
-Screenshots will be added here.
+### Home Page
+![Home Page](public/screenshots/home.png)
+
+### Movie Details
+![Movie Details](public/screenshots/movie-details.png)
+
+### Watchlist
+![Watchlist](public/screenshots/watchlist.png)
+
+### User Profile
+![User Profile](public/screenshots/profile.png)
+
 
 ## Getting Started
 
